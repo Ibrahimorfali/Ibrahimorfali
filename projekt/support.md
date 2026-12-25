@@ -4,6 +4,8 @@
 
 **Python · scikit-learn · TF-IDF · logistisk regression**
 
+[Källkod och träningsdata](https://github.com/Ibrahimorfali/support-ml) · [Prova modellen offline](https://github.com/Ibrahimorfali/support-ml#prova-utan-installation) · [Alla 48 testfrågor med facit](https://github.com/Ibrahimorfali/support-ml/blob/main/resultat.csv)
+
 > Kortet är aktivt och jag ser 25 % hos fiket men vad ska jag slå in i kassan?
 
 Min modell föreslog **Studentpass**. I facit stod **Rabatt**. Den som skrev frågan hade redan ett aktivt kort och behövde veta vilken kod som skulle användas. Just den typen av miss gjorde det här projektet intressant för mig.

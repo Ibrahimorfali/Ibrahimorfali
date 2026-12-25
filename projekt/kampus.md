@@ -8,6 +8,15 @@ Hur kan en student bläddra bland rabatter redan före ansökan, samtidigt som s
 
 Jag utgick från ett befintligt användarflöde och byggde en fristående prototyp med AI-stöd. Jag valde vilka delar av flödet jag ville prova och testade tjänsten ur både studentens och administratörens perspektiv.
 
+## Dator och mobil
+
+<p>
+  <img src="../bilder/kampus-start.jpg" width="74%" alt="Startsidan på dator med sökfält, kategorier och erbjudanden för en besökare som inte loggat in">
+  <img src="../bilder/kampus-studentpass.jpg" width="21.4%" alt="Mobilvyn visar ett godkänt studentpass för testpersonen Alex Demo">
+</p>
+
+[Startsidan före inloggning](../bilder/kampus-start.jpg) · [Godkänt studentpass i mobilen](../bilder/kampus-studentpass.jpg)
+
 ## Från ansökan till studentpass
 
 1. **Studenten** fyller i sina studieuppgifter, bifogar ett exempelintyg och skickar ansökan.

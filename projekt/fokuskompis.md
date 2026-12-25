@@ -4,7 +4,7 @@
 
 **JavaScript · HTML · CSS · Canvas · Web Audio · localStorage**
 
-[Öppna källkoden på GitHub](https://github.com/Ibrahimorfali/fokuskompis)
+[Prova FokusKompis i webbläsaren](https://ibrahimorfali.github.io/fokuskompis/) · [Källkod](https://github.com/Ibrahimorfali/fokuskompis)
 
 Jag ville göra det lättare för ett barn att komma igång med en kort uppgift och sedan ta en paus. Därför byggde jag en webbapp där en vuxen kan välja upplägg och barnet får en aktivitet i taget.
 
@@ -20,7 +20,9 @@ Jag ville att en förälder skulle kunna få förslag på övningar och förstå
 
 ## Prova själv
 
-Ladda ner [projektet](https://github.com/Ibrahimorfali/fokuskompis) och öppna `index.html` i webbläsaren. Starta ett kort fokuspass och prova att byta mellan en ritövning och en rörelsepaus.
+[Öppna appen](https://ibrahimorfali.github.io/fokuskompis/) och välj **Starta pass**. I **Föräldraläge** kan du prova att ändra längden på ett pass med demokoden `1234`.
+
+Vill du köra appen offline kan du ladda ner [projektet](https://github.com/Ibrahimorfali/fokuskompis) och öppna `index.html` i webbläsaren.
 
 ---
 
